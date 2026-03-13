@@ -1,0 +1,25 @@
+[package]
+name = "local-bytes"
+version = "1.5.2"
+authors = ["Nikolay Kim <fafhrd91@gmail.com>"]
+description = "Types and traits for working with bytes (bytes crate fork)"
+#documentation = "https://docs.rs/ntex-bytes"
+#repository = "https://github.com/ntex-rs/ntex"
+readme = "README.md"
+keywords = ["buffers", "zero-copy", "io"]
+categories = ["network-programming", "data-structures"]
+edition = "2024"
+rust-version = "1.88"
+license = "MIT OR Apache-2.0"
+
+[features]
+default = []
+
+[dependencies]
+bytes = "1"
+serde = "1.0"
+simdutf8 = "0.1"
+
+[dev-dependencies]
+serde_test = "1.0"
+serde_json = "1.0"
